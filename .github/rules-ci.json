@@ -1,0 +1,18 @@
+{
+  "locale": "zh-CN",
+  "locales": [
+    {
+      "locale": "zh-CN",
+      "repo": "UiloOrg/agent-rules-workspace-zh"
+    },
+    {
+      "locale": "en-US",
+      "repo": "UiloOrg/agent-rules-workspace",
+      "enabled": false
+    }
+  ],
+  "pathAliases": {
+    "zh-CN": {},
+    "en-US": {}
+  }
+}
